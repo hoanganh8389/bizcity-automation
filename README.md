@@ -33,3 +33,9 @@ Phát triển nhanh. Tin cậy. Kết nối xuyên suốt.
 
 <sub>Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo.</sub>
 <!-- opensilk:footer:end -->
+
+<!-- opensilk:contact:start -->
+**Contact · Liên hệ:** Johnny Chu (Chu Hoàng Anh)
+
+📞 0931576886 · ✉️ [hoanganh.itm@gmail.com](mailto:hoanganh.itm@gmail.com) · [x.com/hlvchu](https://x.com/hlvchu) · [x.com/johnnychubiz](https://x.com/johnnychubiz) · [bizcity.vn](https://bizcity.vn)
+<!-- opensilk:contact:end -->
